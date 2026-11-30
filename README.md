@@ -254,6 +254,8 @@ This repo includes papers about methods, benchmarks and evaluation for code gene
 
 86. [**Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments**](https://arxiv.org/abs/2611.02928) *Xusen Hei, Jiali Chen, Jinyu Yang, Yi Cai.* Arxiv 2026.11.02. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/black1948/lab2sim)](https://github.com/black1948/lab2sim)
 
+87. [**SWE-Recreation: Benchmarking Coding Agents for Software Recreation**](https://arxiv.org/abs/2611.26311) *Zhiyao Xu, Zhanjie Ding, Hongyao Yu, Jingyu Xiao.* Arxiv 2026.11.19. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/nologistic/recreate-anything)](https://github.com/nologistic/recreate-anything)
+
 ## 2. Scientific Plots Code Generation
 
 1. [**Plot2Code: A Comprehensive Benchmark for Evaluating Multi-modal Large Language Models in Code Generation from Scientific Plots.**](https://arxiv.org/abs/2405.07990) *Chengyue Wu, Yixiao Ge, Qiushan Guo, Jiahao Wang, Zhixuan Liang, Zeyu Lu, Ying Shan, Ping Luo
