@@ -256,6 +256,8 @@ This repo includes papers about methods, benchmarks and evaluation for code gene
 
 87. [**SWE-Recreation: Benchmarking Coding Agents for Software Recreation**](https://arxiv.org/abs/2611.26311) *Zhiyao Xu, Zhanjie Ding, Hongyao Yu, Jingyu Xiao.* Arxiv 2026.11.19. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/nologistic/recreate-anything)](https://github.com/nologistic/recreate-anything)
 
+88. [**WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation**](https://arxiv.org/abs/2611.34292) *Tianxiang Jiang, Sheng Xia, Yilin Long, Kanghui Tian, Linquan Wu, Yongheng Zhang, Daixian Liu, Di Yin, Yi Wang, Yu Qiao, Qinglong Zhang.* Arxiv 2026.11.25. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/Arsiuuu/WebVibe)](https://github.com/Arsiuuu/WebVibe)
+
 ## 2. Scientific Plots Code Generation
 
 1. [**Plot2Code: A Comprehensive Benchmark for Evaluating Multi-modal Large Language Models in Code Generation from Scientific Plots.**](https://arxiv.org/abs/2405.07990) *Chengyue Wu, Yixiao Ge, Qiushan Guo, Jiahao Wang, Zhixuan Liang, Zeyu Lu, Ying Shan, Ping Luo
