@@ -519,6 +519,8 @@ This repo includes papers about methods, benchmarks and evaluation for code gene
 
 3. [**WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis**](https://arxiv.org/abs/2606.01869) *Shuo Lu, Yinuo Xu, Kecheng Yu, Siru Jiang, Yongcan Yu, Yubin Wang, Haitao Yang, Yuxiang Zhang, Bin Wang, Ran He, Jian Liang.* Arxiv 2026.06.01.
 
+4. [**Code Any Shape: Feedforward 3D Program Generation from a Single Image**](https://arxiv.org/abs/2612.11712) *Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille.* Arxiv 2026.12.07. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/dyfcalid/code-any-shape)](https://github.com/dyfcalid/code-any-shape)
+
 
 
 ## 12. Game
