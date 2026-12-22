@@ -523,6 +523,8 @@ This repo includes papers about methods, benchmarks and evaluation for code gene
 
 4. [**Code Any Shape: Feedforward 3D Program Generation from a Single Image**](https://arxiv.org/abs/2612.11712) *Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille.* Arxiv 2026.12.07. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/dyfcalid/code-any-shape)](https://github.com/dyfcalid/code-any-shape)
 
+5. [**BlenderArena: A Professional-Pipeline Benchmark for 3D Agents**](https://arxiv.org/abs/2612.19785) *Mingjing Yi, Yu Zhu, Baolin Liu, Zongyuan Yang, Yuke Lou, Yang Han, Shimu Wang, Zhengdong Guo.* Arxiv 2026.12.12. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/SeeleAI/BlenderArena)](https://github.com/SeeleAI/BlenderArena)
+
 
 
 ## 12. Game
